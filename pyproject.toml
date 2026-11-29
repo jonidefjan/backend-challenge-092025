@@ -1,2 +1,7 @@
 [tool.ruff]
 exclude = ["tests/"]
+
+[tool.ruff.lint]
+# Fixa o conjunto clássico de regras: versões novas do ruff ampliaram o padrão
+# e a CI (que instala o ruff mais recente) passou a falhar sem mudança no código.
+select = ["E4", "E7", "E9", "F"]
